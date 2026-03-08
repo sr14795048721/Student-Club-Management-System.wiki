@@ -34,19 +34,19 @@ Welcome to the Student-Club-Management-System wiki!
 
 ## 文档
 ### 用户文档
-- [用户指南](User-Guide.md) - 系统使用说明
-- [功能介绍](Features.md) - 详细功能说明
+- [用户指南](User-Guide) - 系统使用说明
+- [功能介绍](Features) - 详细功能说明
 
 ### 开发者文档
-- [开发者指南](Developer-Guide.md) - 开发环境搭建和技术说明
-- [API参考](API-Reference.md) - 完整的API文档
-- [数据库设计](Database-Design.md) - 数据库结构和设计说明
-- [部署指南](Deployment-Guide.md) - 生产环境部署说明
+- [开发者指南](Developer-Guide) - 开发环境搭建和技术说明
+- [API参考](API-Reference) - 完整的API文档
+- [数据库设计](Database-Design) - 数据库结构和设计说明
+- [部署指南](Deployment-Guide) - 生产环境部署说明
 
 ### 帮助文档
-- [配置说明](CONFIG.md) - 系统配置说明
-- [部署测试](DEPLOYMENT.md) - 部署和测试指南
-- [新闻管理](NEWS_MANAGEMENT.md) - 新闻管理系统使用说明
+- [配置说明](CONFIG) - 系统配置说明
+- [部署测试](DEPLOYMENT) - 部署和测试指南
+- [新闻管理](NEWS_MANAGEMENT) - 新闻管理系统使用说明
 
 ## 快速开始
 
