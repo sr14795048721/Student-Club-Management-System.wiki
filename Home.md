@@ -97,10 +97,6 @@ society/
 ├── requirements.txt         # Python 依赖
 ├── society_system.db        # SQLite 数据库
 ├── README.md               # 项目文档
-├── HelpDocument/           # 帮助文档
-│   ├── CONFIG.md          # 配置说明
-│   ├── DEPLOYMENT.md      # 部署指南
-│   └── NEWS_MANAGEMENT.md # 新闻管理
 ├── image/                  # 图片资源
 │   ├── banners/           # 轮播图
 │   ├── log.image/         # 登录页图片
